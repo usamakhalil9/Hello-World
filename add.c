@@ -1,5 +1,5 @@
 #include <stdio.h>
-//zum comilierern folgebn sie den befehl :gcc add.c -o add
+//zum comilierern folgebn sie den befehl :gcc add.c -o add.exe
 int main(void) {
     int x, y, sum;
     int Rem;
