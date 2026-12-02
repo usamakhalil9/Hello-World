@@ -1,5 +1,5 @@
 #include <stdio.h>
-//zum comilierern folgebn sie den befehl :gcc seq.c -o seq.exe
+//zum comilierern folgebn sie den befehl :gcc seqneu.c -o seqneu.exe
 int main(void) {
     int number, start, end;
     printf("Enter the starting number: ");
